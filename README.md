@@ -1,0 +1,2 @@
+# glitchcorestore.github.io
+glitchcore
